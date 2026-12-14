@@ -1,0 +1,6 @@
+{
+  "name": "ALX Security",
+  "description": "Enterprise-grade AI-powered 3D cybersecurity platform featuring interactive cyber labs, threat intelligence, security tool encyclopedia, research center, online security utilities, and Jarvis AI assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
